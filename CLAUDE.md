@@ -2,7 +2,7 @@
 
 **Always invoke `developing-unity-games` when working in this repo.**
 Read applicable `~/unity-projects/CLAUDE.md` guidance and the workspace project
-memory index. Use `studio-repo-discipline` before edits or Git writes.
+memory index. Use `push` before edits or Git writes.
 
 ## Read for the task
 
